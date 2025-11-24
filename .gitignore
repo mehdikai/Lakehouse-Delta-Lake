@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Data files
+data/raw/*.parquet
+data/bronze/
+data/silver/
+data/gold/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
