@@ -1,4 +1,4 @@
-# TP5 - Mini Lakehouse avec Delta Lake 🏗️
+# Mini Lakehouse avec Delta Lake 🏗️
 
 [![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/)
 [![PySpark](https://img.shields.io/badge/PySpark-4.0.1-orange.svg)](https://spark.apache.org/)
@@ -406,3 +406,4 @@ Tous droits réservés à des fins pédagogiques.
 ---
 
 *Dernière mise à jour : Novembre 2025*
+
